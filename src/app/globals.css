@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #080808;
+    --foreground: #ffffff;
+    --accent: #d4af37;
+    --accent-foreground: #ffffff;
+    --border: #1a1a1a;
+    --muted: #121212;
+    --muted-foreground: #999999;
+  }
+
+  @theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-border: var(--border);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --font-heading: 'Italiana', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  * {
+    scroll-behavior: smooth;
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased selection:bg-accent selection:text-black;
+    font-family: var(--font-body), sans-serif;
+    background-image: url("https://www.transparenttextures.com/patterns/black-linen.png"); /* Subtle Noise/Texture Overlay */
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-[0.1em] uppercase;
+    font-family: var(--font-heading), serif;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+  }
+  
+  .bg-glass {
+    @apply bg-background/90 backdrop-blur-xl border-b border-white/5;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .letter-spread {
+    letter-spacing: 0.4em;
+  }
+}
