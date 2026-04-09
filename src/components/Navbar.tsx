@@ -53,18 +53,14 @@ const Navbar = () => {
           </Link>
         </div>
 
-        {/* Mobile Menu Icon (Simple version) */}
-        <div className="md:hidden text-white cursor-pointer">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            strokeWidth={1.5}
-            stroke="currentColor"
-            className="w-8 h-8"
+        {/* Mobile reservation button */}
+        <div className="md:hidden">
+          <Link
+            href="#reservation"
+            className="inline-flex items-center justify-center px-6 py-3 bg-accent text-black hover:bg-white hover:text-black transition-all duration-500 uppercase tracking-[0.2em] text-[10px] font-bold font-body"
           >
-            <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-          </svg>
+            Reservation
+          </Link>
         </div>
       </div>
     </nav>

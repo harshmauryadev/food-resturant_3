@@ -5,6 +5,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import MenuTab from "@/components/MenuTab";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -28,9 +29,9 @@ export default function Home() {
           <p className="max-w-2xl mx-auto text-muted-foreground text-sm mb-14 tracking-[0.2em] uppercase opacity-60 font-body">
             From farm-to-table ingredients to world-class plating.
           </p>
-          <button className="px-14 py-4 bg-accent text-black hover:bg-white hover:text-black transition-all duration-700 uppercase tracking-[0.3em] text-[10px] font-bold font-body">
+          <Link  href="#reservation" className="px-14 py-4 bg-accent text-black hover:bg-white hover:text-black transition-all duration-700 uppercase tracking-[0.3em] text-[10px] font-bold font-body">
             Book Your Table
-          </button>
+          </Link>
         </div>
       </section>
 

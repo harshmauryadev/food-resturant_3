@@ -2,7 +2,7 @@
 
 const Hero = () => {
   return (
-    <section id="home" className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative h-screen min-h-175 flex items-center justify-center overflow-hidden">
       {/* Background with parallax effect simulation */}
       <div
         className="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-1000 transform scale-105"
@@ -15,9 +15,9 @@ const Hero = () => {
         {/* Animated Reveal Container */}
         <div className="flex flex-col items-center justify-center space-y-12">
           <div className="reveal active flex flex-col items-center">
-            <span className="block text-accent font-body tracking-[1em] text-xs md:text-sm uppercase mb-6 animate-fadeIn">
+            {/* <span className="block text-accent font-body tracking-[1em] text-xs md:text-sm uppercase mb-6 animate-fadeIn">
               Est. 1995 • New York
-            </span>
+            </span> */}
             <h1 className="text-6xl md:text-9xl lg:text-[10rem] font-bold font-heading text-white tracking-[0.2em] uppercase leading-none mb-10 animate-slideUp">
               BHAUKALI <br /> <span className="text-accent italic font-extralight opacity-80 tracking-normal lower transform -translate-y-4 inline-block">Bites</span>
             </h1>
